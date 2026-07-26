@@ -1,76 +1,109 @@
-<h1 align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=40&pause=1000&color=6EE7F7&center=true&vCenter=true&width=600&lines=Hello+There%2C+I'm+Harshan" alt="Harshan" />
-</h1>
+<table>
+<tr>
 
-<div align="center">
+<td width="60%" valign="top">
 
-**`LEARNING to CODE, CODING to BUILD, BUILDING to LEARN`**
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/harshan07-/)
-[![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:bharshan17@gmail.com)
-
-
-</div>
-
----
+## About Me
 
 ```python
 harshan = {
-    "status": "⚡ Working on something cool",
-    "open_to": "🤝 Collabs, projects, weird ideas",
-    "fun_fact":  "I code. That's the bit.",
+    "status": "⚡ Building cool things",
+    "currently": "DE • FastAPI • AI/ML",
+    "open_to": "🤝 Collaborations & Projects",
+    "fun_fact": "I code. That's the bit."
 }
 ```
 
----
-
-## Stack
-
-<div align="center">
-
-**Languages** <br>
-![Python](https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-
-**Frontend** <br>
-![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
-
-**Backend** <br>
-![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi)
-
-**AI / ML** <br>
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas)
-![scikit-learn](https://img.shields.io/badge/sklearn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black)
-
-**Databases** <br>
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
-
-**Tools** <br>
-![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-121011?style=for-the-badge&logo=github)
-![Anaconda](https://img.shields.io/badge/Anaconda-44A833?style=for-the-badge&logo=anaconda&logoColor=white)
-
-</div>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/harshan07-/)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:bharshan17@gmail.com)
 
 ---
 
-## Stats
+## Featured Projects
 
-<div align="center">
+### ⁙ FutHommie
+Football analytics platform built with **React, FastAPI & MySQL**, delivering live statistics, league standings and match insights.
 
-[![Streak](https://streak-stats.demolab.com?user=Harshan07-web&theme=tokyonight&hide_border=true)](https://github.com/Harshan07-web)
+<br>
 
-</div>
+### ⁘ Rx-Block
+Blockchain-powered pharmaceutical supply chain platform using **FastAPI, Ethereum and AI** to detect and prevent counterfeit drugs.
 
-<div align="center">
+<br>
 
-[![Stats](https://github-readme-stats-kappa-ten-80.vercel.app/api?username=Harshan07-web&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&show_icons=true)](https://github.com/Harshan07-web)
+### ⁙ Reinforcement Learning Football Simulation
+Counterfactual football intelligence platform that evaluates player decisions using **reinforcement learning** and interactive visualizations.
 
-[![Top Langs](https://github-readme-stats-kappa-ten-80.vercel.app/api/top-langs/?username=Harshan07-web&theme=tokyonight&hide_border=true&layout=compact)](https://github.com/Harshan07-web)
+<br>
 
-[![Trophies](https://github-profile-trophy.vercel.app/?username=Harshan07-web&theme=radical&no-frame=true&no-bg=true&margin-w=4&row=1)](https://github.com/Harshan07-web)
+### ⁘ API Benchmarking Suite
+High-performance API benchmarking tool for evaluating **latency, throughput and concurrency** across backend services.
 
-</div>
+<br>
+
+### Open Source Contributions
+
+- **⁖ LeetLog AI** – AI-powered developer productivity tool
+- **⁖ BizInsight-AI** – Business analytics platform
+- **⁖ Agri-Vision** – Computer vision for crop disease detection
+- **⁖ Dev-Path** – Developer learning platform
+- **⁖ DeckFlow** – Presentation workflow tool
+
+</td>
+
+<td width="40%" valign="top">
+
+## Skills
+
+**Languages**
+
+Python • Java
+
+<br>
+
+**Backend**
+
+FastAPI
+
+<br>
+
+**Data Engineering**
+
+ETL • API Handling • Pipeline Automation
+
+<br>
+
+**AI / ML**
+
+NumPy • Pandas • Scikit-Learn • Matplotlib
+
+<br>
+
+**Databases**
+
+MySQL • PostgreSQL
+
+<br>
+
+**Tools**
+
+Git • Anaconda
+
+---
+
+## GitHub Stats
+
+<p align="center">
+
+<img width="95%" src="https://github-readme-stats-kappa-ten-80.vercel.app/api?username=Harshan07-web&theme=tokyonight&hide_border=true&show_icons=true&include_all_commits=true&count_private=true"/>
+
+<br><br>
+
+<img width="95%" src="https://github-readme-stats-kappa-ten-80.vercel.app/api/top-langs/?username=Harshan07-web&layout=compact&theme=tokyonight&hide_border=true"/>
+
+</p>
+
+</td>
+
+</tr>
+</table>
