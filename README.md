@@ -41,7 +41,7 @@ High-performance API benchmarking tool for evaluating **latency, throughput and 
 
 <br>
 
-### Open Source Contributions
+### Open Source Contributions (Via GSSoC 26')
 
 - **⁖ LeetLog AI** – AI-powered developer productivity tool
 - **⁖ BizInsight-AI** – Business analytics platform
