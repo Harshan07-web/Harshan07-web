@@ -5,39 +5,39 @@
 
 ## About Me
 
-```python
-harshan = {
-    "status": "⚡ Building cool things",
-    "currently": "DE • FastAPI • AI/ML",
-    "open_to": "🤝 Collaborations & Projects",
-    "fun_fact": "I code. That's the bit."
-}
-```
+Engineering undergrad and soon-to-be fresher building ML projects, AI applications, data pipelines, and full stack applications. Actively looking for job opportunities and open to collaborating on projects.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/harshan07-/)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:bharshan17@gmail.com)
+[![Deep-ML](https://img.shields.io/badge/Deep--ML-6E40C9?style=for-the-badge&logo=pytorch&logoColor=white)](https://www.deep-ml.com/profile/pPuZiaGeSvgFOTOFqIYRg9nYjdw2)
+[![Website](https://img.shields.io/badge/Website-0F172A?style=for-the-badge&logo=googlechrome&logoColor=white)](https://harshan07-web.github.io/portfolio/)
 
 ---
 
 ## Featured Projects
 
-### ⁙ FutHommie
-Football analytics platform built with **React, FastAPI & MySQL**, delivering live statistics, league standings and match insights.
+### ⁙ Counterfactual Football Intelligence
+Football analytics platform using **StatsBomb 360° data, XGBoost & React** to score player decisions and compare counterfactual alternatives.
 
 <br>
 
-### ⁘ Rx-Block
-Blockchain-powered pharmaceutical supply chain platform using **FastAPI, Ethereum and AI** to detect and prevent counterfeit drugs.
+### ⁘ Centralized Vulnerability Platform
+Vulnerability intelligence platform aggregating **NVD, CISA KEV, EPSS & OSV** feeds with **Python & JavaScript** for CVSS/EPSS enrichment and triage.
 
 <br>
 
-### ⁙ Reinforcement Learning Football Simulation
-Counterfactual football intelligence platform that evaluates player decisions using **reinforcement learning** and interactive visualizations.
+### ⁙ Football Simulation
+90-minute match simulation engine built with **Python, Pygame & Reinforcement Learning** to model tactical passing, dribbling, and shooting policies.
 
 <br>
 
-### ⁘ API Benchmarking Suite
-High-performance API benchmarking tool for evaluating **latency, throughput and concurrency** across backend services.
+### ⁘ FutHommie
+End-to-end football analytics platform built with **Python, FastAPI, MySQL & React**, delivering live standings, team stats, and player insights.
+
+<br>
+
+### ⁙ Rx-Block
+Hybrid blockchain pharmaceutical traceability platform using **FastAPI, Solidity, MySQL & IPFS** to verify batches and prevent counterfeit drugs.
 
 <br>
 
@@ -57,13 +57,13 @@ High-performance API benchmarking tool for evaluating **latency, throughput and 
 
 **Languages**
 
-Python • Java
+Python • Java • SQL • Rust(Learning)
 
 <br>
 
 **Backend**
 
-FastAPI
+FastAPI • Django
 
 <br>
 
@@ -81,7 +81,7 @@ NumPy • Pandas • Scikit-Learn • Matplotlib
 
 **Databases**
 
-MySQL • PostgreSQL
+MySQL
 
 <br>
 
